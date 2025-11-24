@@ -1,0 +1,37 @@
+﻿import Link from "next/link";
+
+const footerLinks = [
+  { label: "Ø®Ø¯Ù…Ø§Øª", href: "#services" },
+  { label: "Ù¾Ø±ÙˆØ³Ù‡", href: "#process" },
+  { label: "Ù†Ù…ÙˆÙ†Ù‡â€ŒÚ©Ø§Ø±Ù‡Ø§", href: "#featured" },
+  { label: "Ø¯Ø±Ø¨Ø§Ø±Ù‡ Ù…Ø§", href: "#about" },
+  { label: "ØªÙ…Ø§Ø³", href: "#contact" },
+];
+
+export function Footer() {
+  return (
+    <footer className="mt-16 border-t border-white/10 py-10 text-right text-white/70">
+      <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 md:flex-row md:items-center md:justify-between">
+        <div className="flex items-center gap-4">
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-lg font-bold text-white">
+            A
+          </div>
+          <div>
+            <p className="text-base font-semibold text-white">ArioStudio</p>
+            <p className="text-xs text-white/60">Ø·Ø±Ø§Ø­ÛŒ ÙˆØ¨ Ùˆ Ø¨Ø±Ù†Ø¯ÛŒÙ†Ú¯</p>
+          </div>
+        </div>
+
+        <nav className="flex flex-wrap items-center gap-4 text-sm">
+          {footerLinks.map((link) => (
+            <Link key={link.href} href={link.href} className="text-white/60 transition hover:text-white">
+              {link.label}
+            </Link>
+          ))}
+        </nav>
+
+        <p className="text-xs text-white/50">Â© {new Date().getFullYear()} ArioStudio. All rights reserved.</p>
+      </div>
+    </footer>
+  );
+}

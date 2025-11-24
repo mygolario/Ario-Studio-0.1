@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background-dark: #0c0c0c;
+  --background-light: #ffffff;
+  --text-light: #f7f7f7;
+  --text-dark: #0c0c0c;
+  --accent-orange: #ff6b35;
+  --accent-purple: #9d4edd;
+  --accent-blue: #3a86ff;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-purple) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(
+    180deg,
+    var(--accent-purple),
+    var(--accent-blue)
+  );
+  border-radius: 999px;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--background-dark);
+}
+
+body {
+  @apply bg-[var(--background-dark)] text-[var(--text-light)] transition-colors duration-500 ease-out antialiased;
+  font-family: var(--font-vazirmatn), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+@layer utilities {
+  .glow-card {
+    @apply relative overflow-hidden rounded-3xl border border-white/5 bg-gradient-to-br from-white/5 via-white/0 to-transparent shadow-glow ring-1 ring-white/10 transition-all duration-500 ease-out;
+  }
+
+  .glow-card::before {
+    content: "";
+    @apply pointer-events-none absolute inset-px rounded-[calc(theme(borderRadius.3xl)-1px)];
+    background: radial-gradient(
+        circle at 20% 20%,
+        rgba(255, 255, 255, 0.08),
+        transparent 45%
+      ),
+      linear-gradient(
+        135deg,
+        rgba(157, 78, 221, 0.25),
+        rgba(58, 134, 255, 0.1)
+      );
+    z-index: 0;
+  }
+
+  .glow-card > * {
+    @apply relative z-[1];
+  }
+}

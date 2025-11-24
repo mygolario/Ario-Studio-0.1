@@ -8,13 +8,13 @@ type ValueCard = {
   icon: JSX.Element;
 };
 
-const iconStyles = "h-8 w-8 text-white";
+const iconStyles = "h-8 w-8 text-accent-purple dark:text-white";
 
 const values: ValueCard[] = [
   {
-    title: "Ø·Ø±Ø§Ø­ÛŒ Ù…ØªÙ†Ø§Ø³Ø¨ Ø¨Ø§ Ø¨ÛŒØ²Ù†Ø³",
+    title: "طراحی متناسب با بیزنس",
     description:
-      "Ø¨Ø§ ÙˆØ±Ú©Ø´Ø§Ù¾ Ú©Ø´Ù Ùˆ ØªØ­Ù„ÛŒÙ„ Ø±Ù‚Ø¨Ø§ØŒ ØªØ¬Ø±Ø¨Ù‡â€ŒØ§ÛŒ Û±Û°Û°Ùª Ø¨ÙˆÙ…ÛŒ Ùˆ Ù‡Ù…â€ŒØ±Ø§Ø³ØªØ§ Ø¨Ø§ Ø§Ù‡Ø¯Ø§Ù Ú©Ø³Ø¨â€ŒÙˆÚ©Ø§Ø± Ø´Ù…Ø§ Ø®Ù„Ù‚ Ù…ÛŒâ€ŒÚ©Ù†ÛŒÙ….",
+      "با ورکشاپ کشف و تحلیل رقبا، تجربه‌ای صددرصد بومی و هماهنگ با اهداف شما می‌سازیم.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconStyles}>
         <path
@@ -28,9 +28,9 @@ const values: ValueCard[] = [
     ),
   },
   {
-    title: "Ú©Ø§Ø± ØªÙ…ÛŒØ² Ùˆ Ù‚Ø§Ø¨Ù„ ØªÙˆØ³Ø¹Ù‡",
+    title: "کار تمیز و قابل توسعه",
     description:
-      "Ú©Ø¯Ù†ÙˆÛŒØ³ÛŒ Ù…Ø¯Ø±Ù† Ø¨Ø§ Next.js Ùˆ Tailwind + Ù…Ø³ØªÙ†Ø¯Ø³Ø§Ø²ÛŒ Ú©Ø§Ù…Ù„ Ø¨Ø±Ø§ÛŒ ØªØ­ÙˆÛŒÙ„ Ø¨ÛŒâ€ŒØ¯Ø±Ø¯Ø³Ø± Ø¨Ù‡ ØªÛŒÙ…â€ŒÙ‡Ø§ÛŒ Ø¢ÛŒÙ†Ø¯Ù‡.",
+      "کدنویسی مدرن با Next.js و Tailwind به‌همراه مستندسازی کامل برای تحویل بی‌دردسر.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconStyles}>
         <path
@@ -44,9 +44,9 @@ const values: ValueCard[] = [
     ),
   },
   {
-    title: "Ø§Ø³ØªÙØ§Ø¯Ù‡ Ù‡ÙˆØ´Ù…Ù†Ø¯Ø§Ù†Ù‡ Ø§Ø² AI",
+    title: "استفاده هوشمندانه از AI",
     description:
-      "Ù‡ÙˆØ´ Ù…ØµÙ†ÙˆØ¹ÛŒ Ø¯Ø± Ù¾Ø±ÙˆØ³Ù‡ ØªØ­Ù‚ÛŒÙ‚ØŒ ØªÙˆÙ„ÛŒØ¯ Ú©Ù¾ÛŒ Ùˆ ØªØ³Øª ØªØ¬Ø±Ø¨Ù‡ Ú©Ø§Ø±Ø¨Ø± Ø§Ø³ØªÙØ§Ø¯Ù‡ Ù…ÛŒâ€ŒØ´ÙˆØ¯Ø› Ù†Ù‡ ÙÙ‚Ø· Ø¯Ø± Ø­Ø¯ Ø´Ø¹Ø§Ø±.",
+      "هوش مصنوعی در تحقیق، نوشتن کپی و تست تجربه کاربر استفاده می‌شود؛ نه فقط در حد شعار.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconStyles}>
         <path
@@ -60,9 +60,9 @@ const values: ValueCard[] = [
     ),
   },
   {
-    title: "Ù‡Ù…Ø±Ø§Ù‡ÛŒ Ù…Ø±Ø­Ù„Ù‡â€ŒØ¨Ù‡â€ŒÙ…Ø±Ø­Ù„Ù‡",
+    title: "همراهی مرحله‌به‌مرحله",
     description:
-      "Ø§Ø² Ø¬Ù„Ø³Ù‡ Ø§Ø³ØªØ±Ø§ØªÚ˜ÛŒ ØªØ§ Ù„Ø§Ù†Ú† Ù†Ù‡Ø§ÛŒÛŒ Ùˆ Ù†Ú¯Ù‡Ø¯Ø§Ø´ØªØŒ Ø¨Ø§ Ø±ÛŒØªÙ… Ù…Ø´Ø®Øµ Ùˆ Ú¯Ø²Ø§Ø±Ø´â€ŒÚ¯ÛŒØ±ÛŒ Ø´ÙØ§Ù Ú©Ù†Ø§Ø± Ø´Ù…Ø§ Ù‡Ø³ØªÛŒÙ….",
+      "از جلسه استراتژی تا لانچ و نگهداشت با ریتم مشخص و گزارش‌گیری شفاف همراه شما هستیم.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconStyles}>
         <path
@@ -102,17 +102,17 @@ export function WhyUs() {
       whileInView="visible"
       viewport={{ once: true, amount: 0.3 }}
       variants={container}
-      className="space-y-8 text-right"
+      className="section-wrapper space-y-8 text-right"
     >
       <div className="space-y-3">
-        <p className="text-sm uppercase tracking-[0.5em] text-white/50">
-          Ú†Ø±Ø§ Ø¢Ø±ÛŒÙˆØŸ
+        <p className="text-sm uppercase tracking-[0.5em] text-slate-500 dark:text-white/50">
+          چرا آریو؟
         </p>
-        <h3 className="text-3xl font-semibold text-white">
-          Ø§Ø±Ø²Ø´â€ŒÙ‡Ø§ÛŒÛŒ Ú©Ù‡ Ù‡Ø± Ù¾Ø±ÙˆÚ˜Ù‡ Ø¨Ø§ Ø¢Ù†â€ŒÙ‡Ø§ Ø³Ø§Ø®ØªÙ‡ Ù…ÛŒâ€ŒØ´ÙˆØ¯
+        <h3 className="text-3xl font-semibold text-slate-900 dark:text-white">
+          ارزش‌هایی که هر پروژه با آن‌ها ساخته می‌شود
         </h3>
-        <p className="text-base text-white/70">
-          ØªÛŒÙ… Ù…Ø§ Ù…Ø«Ù„ Ø´Ø±ÛŒÚ© Ù…Ø­ØµÙˆÙ„ Ú©Ù†Ø§Ø± Ø´Ù…Ø§Ø³ØªØ› Ù†Ù‡ ÙÙ‚Ø· ÛŒÚ© Ù…Ø¬Ø±ÛŒ.
+        <p className="text-base text-slate-600 dark:text-white/70">
+          تیم ما مثل شریک محصول کنار شماست؛ نه فقط یک مجری.
         </p>
       </div>
 
@@ -121,13 +121,15 @@ export function WhyUs() {
           <motion.article
             key={value.title}
             variants={item}
-            className="glow-card relative overflow-hidden rounded-[28px] border border-white/10 bg-white/5 p-6"
+            className="glow-card relative overflow-hidden rounded-[28px] border border-black/5 bg-white p-6 text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-white/80"
           >
-            <div className="mb-4 inline-flex rounded-2xl border border-white/10 bg-white/5 p-3 text-accent-purple shadow-[0_10px_30px_rgba(0,0,0,0.35)]">
+            <div className="mb-4 inline-flex rounded-2xl border border-slate-200 bg-white/80 p-3 text-accent-purple shadow-[0_10px_30px_rgba(15,23,42,0.12)] dark:border-white/10 dark:bg-white/5">
               {value.icon}
             </div>
-            <h4 className="text-2xl font-semibold text-white">{value.title}</h4>
-            <p className="mt-3 text-sm leading-7 text-white/70">
+            <h4 className="text-2xl font-semibold text-slate-900 dark:text-white">
+              {value.title}
+            </h4>
+            <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-white/70">
               {value.description}
             </p>
           </motion.article>

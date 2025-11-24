@@ -9,13 +9,13 @@ type ProcessStep = {
 };
 
 const iconClasses =
-  "h-6 w-6 text-white drop-shadow-[0_10px_20px_rgba(157,78,221,0.45)]";
+  "h-6 w-6 text-accent-purple drop-shadow-[0_10px_20px_rgba(157,78,221,0.35)] dark:text-white";
 
 const steps: ProcessStep[] = [
   {
-    title: "Ø«Ø¨Øª Ø¨Ø±ÛŒÙ Ø§ÙˆÙ„ÛŒÙ‡",
+    title: "ثبت بریف اولیه",
     description:
-      "Ø¬Ù„Ø³Ù‡ Ù‡Ù…Ø§Ù‡Ù†Ú¯ÛŒ Ø³Ø±ÛŒØ¹ + ÙØ±Ù… Ø¨Ø±ÛŒÙ Ø¢Ù†Ù„Ø§ÛŒÙ† Ø¨Ø±Ø§ÛŒ Ø¬Ù…Ø¹â€ŒØ¢ÙˆØ±ÛŒ Ø§Ù‡Ø¯Ø§ÙØŒ Ù…Ø®Ø§Ø·Ø¨ Ùˆ Ù…Ø­Ø¯ÙˆØ¯ÛŒØªâ€ŒÙ‡Ø§.",
+      "جلسه هماهنگی سریع + فرم بریف آنلاین برای جمع‌آوری اهداف، مخاطب و محدودیت‌ها.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconClasses}>
         <path
@@ -29,9 +29,9 @@ const steps: ProcessStep[] = [
     ),
   },
   {
-    title: "ØªØ­Ù„ÛŒÙ„ Ùˆ Ù¾ÛŒØ´Ù†Ù‡Ø§Ø¯",
+    title: "تحلیل و پیشنهاد",
     description:
-      "ØªØ­Ù‚ÛŒÙ‚ Ø±Ù‚Ø¨Ø§ØŒ Ø³Ø§Ø®Øª Ù†Ù‚Ø´Ù‡ Ø±Ø§Ù‡ Ùˆ Ø§Ø±Ø§Ø¦Ù‡ Deck Ù¾ÛŒØ´Ù†Ù‡Ø§Ø¯ÛŒ Ø´Ø§Ù…Ù„ Ù…Ø­Ø¯ÙˆØ¯Ù‡ØŒ Ø²Ù…Ø§Ù†â€ŒØ¨Ù†Ø¯ÛŒ Ùˆ Ù‡Ø²ÛŒÙ†Ù‡.",
+      "تحقیق رقبا، ساخت نقشه راه و ارائه دک پیشنهادی شامل محدوده، زمان‌بندی و هزینه.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconClasses}>
         <path
@@ -50,9 +50,9 @@ const steps: ProcessStep[] = [
     ),
   },
   {
-    title: "Ø·Ø±Ø§Ø­ÛŒ ÙˆØ§ÛŒØ±ÙØ±ÛŒÙ… Ùˆ Ù‡ÙˆÛŒØª Ø¨ØµØ±ÛŒ",
+    title: "طراحی وایرفریم و هویت بصری",
     description:
-      "Ù‡Ù…Ú©Ø§Ø±ÛŒ ØªØ¹Ø§Ù…Ù„ÛŒ Ø±ÙˆÛŒ ÙˆØ§ÛŒØ±ÙØ±ÛŒÙ…ØŒ Moodboard Ùˆ Direction Ø¨ØµØ±ÛŒ ØªØ§ ØªØ§ÛŒÛŒØ¯ Ù†Ù‡Ø§ÛŒÛŒ Ù…Ø³ÛŒØ± Ø¯ÛŒØ²Ø§ÛŒÙ†.",
+      "همکاری تعاملی روی وایرفریم، مودبورد و دایرکشن بصری تا تایید نهایی مسیر دیزاین.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconClasses}>
         <path
@@ -71,9 +71,9 @@ const steps: ProcessStep[] = [
     ),
   },
   {
-    title: "Ø·Ø±Ø§Ø­ÛŒ Ù†Ù‡Ø§ÛŒÛŒ Ùˆ ØªÙˆØ³Ø¹Ù‡",
+    title: "طراحی نهایی و توسعه",
     description:
-      "Ù¾ÛŒØ§Ø¯Ù‡â€ŒØ³Ø§Ø²ÛŒ Ú©Ø§Ù…Ù„ UI Ø¯Ø± Next.js + Ø§Ù†ÛŒÙ…ÛŒØ´Ù†â€ŒÙ‡Ø§ÛŒ ØªØ¹Ø§Ù…Ù„ÛŒØŒ ØªØ³Øª Ú©ÛŒÙÛŒØª Ùˆ Ø§ØªØµØ§Ù„ Ø¨Ù‡ Ø§Ø¨Ø²Ø§Ø±Ù‡Ø§ÛŒ Ù…Ø­ØªÙˆØ§.",
+      "پیاده‌سازی کامل UI در Next.js با انیمیشن‌های تعاملی، تست کیفیت و اتصال به ابزار محتوا.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconClasses}>
         <path
@@ -91,9 +91,9 @@ const steps: ProcessStep[] = [
     ),
   },
   {
-    title: "Ù„Ø§Ù†Ú† Ùˆ ØªØ­ÙˆÛŒÙ„",
+    title: "لانچ و تحویل",
     description:
-      "Ø¯ÛŒÙ¾Ù„ÙˆÛŒ Ø±ÙˆÛŒ Ø²ÛŒØ±Ø³Ø§Ø®Øª Ø¯Ù„Ø®ÙˆØ§Ù‡ØŒ Ø¢Ù…ÙˆØ²Ø´ ØªÛŒÙ…ØŒ ØªØ­ÙˆÛŒÙ„ Ù…Ø³ØªÙ†Ø¯Ø§Øª Ùˆ Ø¯ÙˆØ±Ù‡ Ù¾Ø´ØªÛŒØ¨Ø§Ù†ÛŒ Ù¾Ø³ Ø§Ø² Ù„Ø§Ù†Ú†.",
+      "دیپلوی روی زیرساخت دلخواه، آموزش تیم، تحویل مستندات و پشتیبانی پس از لانچ.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" className={iconClasses}>
         <path
@@ -124,21 +124,21 @@ const stepVariants = {
 
 export function ProcessTimeline() {
   return (
-    <section id="process" className="space-y-8 text-right">
+    <section id="process" className="section-wrapper space-y-8 text-right">
       <div className="space-y-3">
-        <p className="text-sm uppercase tracking-[0.5em] text-white/50">
-          ÙØ±Ø¢ÛŒÙ†Ø¯ Ù‡Ù…Ú©Ø§Ø±ÛŒ
+        <p className="text-sm uppercase tracking-[0.5em] text-slate-500 dark:text-white/50">
+          فرآیند همکاری
         </p>
-        <h3 className="text-3xl font-semibold text-white">
-          Ø§Ø² Ø¨Ø±ÛŒÙ ØªØ§ Ù„Ø§Ù†Ú†ØŒ Ø¨Ø§ Ù…Ø³ÛŒØ± Ú©Ø§Ù…Ù„Ø§ Ø´ÙØ§Ù
+        <h3 className="text-3xl font-semibold text-slate-900 dark:text-white">
+          از بریف تا لانچ، با مسیر کاملا شفاف
         </h3>
-        <p className="text-base text-white/70">
-          Ù‡Ø± ÙØ§Ø² Ø¨Ø§ ØªØ­ÙˆÛŒÙ„ Ù…Ø´Ø®Øµ Ùˆ Ø¨Ø§Ø²Ø®ÙˆØ±Ø¯ Ø´Ù…Ø§ ØªØ§ÛŒÛŒØ¯ Ù…ÛŒâ€ŒØ´ÙˆØ¯ ØªØ§ Ø±ÛŒØ³Ú© Ù¾Ø±ÙˆÚ˜Ù‡ Ø¨Ù‡ Ø­Ø¯Ø§Ù‚Ù„ Ø¨Ø±Ø³Ø¯.
+        <p className="text-base text-slate-600 dark:text-white/70">
+          هر فاز با تحویل مشخص و بازخورد شما تایید می‌شود تا ریسک پروژه به حداقل برسد.
         </p>
       </div>
 
       <div className="relative">
-        <span className="pointer-events-none absolute inset-y-0 right-4 block w-px bg-gradient-to-b from-accent-purple/60 via-white/10 to-transparent md:left-1/2 md:-translate-x-1/2 md:right-auto" />
+        <span className="pointer-events-none absolute inset-y-0 right-4 block w-px bg-gradient-to-b from-accent-purple/60 via-black/10 to-transparent dark:via-white/10 md:left-1/2 md:-translate-x-1/2 md:right-auto" />
         <ul className="space-y-12">
           {steps.map((step, index) => (
             <motion.li
@@ -148,20 +148,22 @@ export function ProcessTimeline() {
               whileInView="visible"
               viewport={{ once: true, amount: 0.4 }}
               variants={stepVariants}
-              className="relative flex flex-col gap-4 rounded-3xl border border-white/10 bg-white/5 p-6 text-white/80 shadow-[0_20px_60px_rgba(0,0,0,0.35)] md:flex-row md:items-center md:gap-8"
+              className="relative flex flex-col gap-4 rounded-3xl border border-black/5 bg-white p-6 text-slate-700 shadow-[0_20px_60px_rgba(15,23,42,0.07)] dark:border-white/10 dark:bg-white/5 dark:text-white/80 md:flex-row md:items-center md:gap-8"
             >
               <div className="flex items-center gap-4 md:w-1/3 md:justify-end">
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-white/20 bg-white/10 text-accent-purple">
+                <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-slate-200 bg-white text-accent-purple dark:border-white/20 dark:bg-white/10">
                   {step.icon}
                 </div>
                 <div>
-                  <p className="text-xs text-white/60">Ù…Ø±Ø­Ù„Ù‡ {index + 1}</p>
-                  <h4 className="text-lg font-semibold text-white">
+                  <p className="text-xs text-slate-500 dark:text-white/60">
+                    مرحله {index + 1}
+                  </p>
+                  <h4 className="text-lg font-semibold text-slate-900 dark:text-white">
                     {step.title}
                   </h4>
                 </div>
               </div>
-              <p className="text-sm leading-7 text-white/70 md:w-2/3">
+              <p className="text-sm leading-7 text-slate-600 dark:text-white/70 md:w-2/3">
                 {step.description}
               </p>
             </motion.li>

@@ -63,7 +63,7 @@ export function Hero() {
       whileInView="visible"
       viewport={{ once: true, amount: 0.4 }}
       variants={containerVariants}
-      className="relative grid gap-12 overflow-hidden py-20 lg:grid-cols-2 lg:gap-20 lg:py-28"
+      className="section-wrapper relative grid gap-12 overflow-hidden lg:grid-cols-2 lg:gap-20"
     >
       <span className="hero-glow pointer-events-none absolute -right-24 top-10 h-64 w-64 rounded-full bg-accent-purple/20 blur-3xl" />
       <span className="hero-glow pointer-events-none absolute -left-32 bottom-0 h-56 w-56 rounded-full bg-accent-blue/20 blur-3xl" />
@@ -71,20 +71,20 @@ export function Hero() {
         variants={itemVariants}
         className="space-y-8 text-right lg:space-y-10"
       >
-        <p className="hero-stagger text-sm uppercase tracking-[0.6em] text-white/50">
+        <p className="hero-stagger text-sm uppercase tracking-[0.6em] text-slate-500 dark:text-white/60">
           ArioStudio / Tehran — 2025
         </p>
 
         <motion.h1
           variants={itemVariants}
-          className="hero-stagger text-3xl font-semibold leading-relaxed text-white sm:text-4xl lg:text-5xl"
+          className="hero-stagger text-3xl font-semibold leading-relaxed text-slate-900 dark:text-white sm:text-4xl lg:text-5xl"
         >
           «استودیوی طراحی وب و برند، برای برندهایی که می‌خواهند جدی دیده شوند.»
         </motion.h1>
 
         <motion.p
           variants={itemVariants}
-          className="hero-stagger text-base leading-9 text-white/70 lg:text-lg"
+          className="hero-stagger text-base leading-9 text-slate-600 dark:text-white/70 lg:text-lg"
         >
           «آریو استودیو صفر تا صد طراحی وب‌سایت و هویت بصری شما را با رویکردی
           مدرن، مینیمال و مجهز به هوش مصنوعی انجام می‌دهد.»
@@ -92,7 +92,7 @@ export function Hero() {
 
         <motion.ul
           variants={containerVariants}
-          className="hero-stagger space-y-4 text-white/80"
+          className="hero-stagger space-y-4 text-slate-700 dark:text-white/80"
         >
           {bulletItems.map((bullet) => (
             <motion.li
@@ -112,13 +112,13 @@ export function Hero() {
         >
           <Link
             href="#contact"
-            className="rounded-full bg-white px-8 py-3 font-semibold text-background-dark shadow-lg shadow-white/20 transition hover:bg-accent-purple hover:text-white"
+            className="rounded-full bg-slate-900 px-8 py-3 font-semibold text-white shadow-lg shadow-slate-900/20 transition hover:bg-slate-800 dark:bg-white dark:text-background-dark dark:shadow-white/20 dark:hover:bg-accent-purple dark:hover:text-white"
           >
             شروع پروژه
           </Link>
           <Link
             href="#services"
-            className="rounded-full border border-white/20 px-6 py-3 text-white/80 transition hover:border-accent-blue/60 hover:text-white"
+            className="rounded-full border border-slate-300 px-6 py-3 text-slate-700 transition hover:border-slate-500 hover:text-slate-900 dark:border-white/20 dark:text-white/80 dark:hover:border-accent-blue/60 dark:hover:text-white"
           >
             مشاهده خدمات
           </Link>

@@ -71,9 +71,9 @@ export function StratoShow() {
     <motion.div
       ref={wrapperRef}
       style={{ y: translateY, opacity }}
-      className="relative overflow-hidden rounded-[2.75rem] border border-white/10 bg-gradient-to-br from-[#040404] via-[#0a0a0a] to-[#050505] p-6 text-white shadow-[0_40px_120px_rgba(0,0,0,0.55)] md:p-10"
+      className="relative overflow-hidden rounded-[2.75rem] border border-black/5 bg-gradient-to-br from-white via-slate-50 to-white text-slate-900 shadow-[0_40px_120px_rgba(15,23,42,0.08)] p-6 md:p-10 dark:border-white/10 dark:bg-gradient-to-br dark:from-[#040404] dark:via-[#0a0a0a] dark:to-[#050505] dark:text-white"
     >
-      <div className="pointer-events-none absolute inset-0 rounded-[2.75rem] bg-gradient-to-br from-accent-purple/25 via-transparent to-accent-blue/10 blur-3xl" />
+      <div className="pointer-events-none absolute inset-0 rounded-[2.75rem] bg-gradient-to-br from-accent-purple/20 via-transparent to-accent-blue/10 blur-3xl dark:from-accent-purple/25 dark:to-accent-blue/10" />
       <div className="relative flex flex-col gap-6 md:h-[520px]" dir="rtl">
         {cards.map((card, index) => (
           <motion.div
@@ -85,7 +85,7 @@ export function StratoShow() {
             transition={{ duration: 0.8, delay: index * 0.1 }}
           >
             <motion.div
-              className={`group rounded-[30px] bg-gradient-to-r ${card.gradient} p-[1.5px] shadow-[0_20px_60px_rgba(0,0,0,0.35)]`}
+              className={`group rounded-[30px] bg-gradient-to-r ${card.gradient} p-[1.5px] shadow-[0_20px_60px_rgba(15,23,42,0.12)] dark:shadow-[0_20px_60px_rgba(0,0,0,0.35)]`}
               animate={{
                 y: [0, card.float, 0],
                 rotate: [
@@ -102,16 +102,20 @@ export function StratoShow() {
                 delay: index * 0.2,
               }}
               whileHover={{
-                scale: 1.05,
-                boxShadow: "0 45px 140px rgba(157, 78, 221, 0.45)",
+                scale: 1.04,
+                boxShadow: "0 45px 140px rgba(157, 78, 221, 0.35)",
               }}
             >
-              <div className="rounded-[28px] bg-white/5 px-6 py-6 text-right text-white/85 backdrop-blur-2xl">
-                <span className="text-xs text-white/60">{card.badge}</span>
-                <h3 className="mt-2 text-xl font-semibold text-white">
+              <div className="rounded-[28px] bg-white px-6 py-6 text-right text-slate-800 backdrop-blur-2xl dark:bg-white/5 dark:text-white/85">
+                <span className="text-xs text-slate-500 dark:text-white/60">
+                  {card.badge}
+                </span>
+                <h3 className="mt-2 text-xl font-semibold text-slate-900 dark:text-white">
                   {card.title}
                 </h3>
-                <p className="mt-1 text-sm text-white/70">{card.subtitle}</p>
+                <p className="mt-1 text-sm text-slate-600 dark:text-white/70">
+                  {card.subtitle}
+                </p>
               </div>
             </motion.div>
           </motion.div>

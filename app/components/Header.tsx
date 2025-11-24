@@ -44,20 +44,24 @@ export function Header() {
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "border-b border-white/5 bg-background-dark/80 backdrop-blur-3xl shadow-[0_20px_60px_rgba(0,0,0,0.55)]"
+          ? "border-b border-black/5 bg-white/80 text-slate-900 shadow-[0_15px_50px_rgba(0,0,0,0.15)] backdrop-blur-2xl dark:border-white/5 dark:bg-background-dark/80 dark:text-white shadow-none"
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex w-full max-w-6xl items-center gap-6 px-6 py-4 text-sm text-white/80">
+      <div className="mx-auto flex w-full max-w-6xl items-center gap-6 px-6 py-4 text-sm text-slate-700 dark:text-white/80">
         <div className="flex items-center gap-3 text-right">
-          <div className="h-10 w-10 rounded-2xl border border-white/10 bg-white/5 backdrop-blur">
-            <div className="flex h-full w-full items-center justify-center text-lg font-bold tracking-[0.3em] text-white">
+          <div className="h-10 w-10 rounded-2xl border border-black/10 bg-white/80 text-slate-900 backdrop-blur dark:border-white/10 dark:bg-white/5 dark:text-white">
+            <div className="flex h-full w-full items-center justify-center text-lg font-bold tracking-[0.3em]">
               A
             </div>
           </div>
           <div>
-            <p className="text-base font-semibold text-white">ArioStudio</p>
-            <p className="text-xs text-white/60">طراحی وب و برندینگ</p>
+            <p className="text-base font-semibold text-slate-900 dark:text-white">
+              ArioStudio
+            </p>
+            <p className="text-xs text-slate-500 dark:text-white/60">
+              طراحی وب و برندینگ
+            </p>
           </div>
         </div>
 
@@ -67,7 +71,7 @@ export function Header() {
               <li key={item.href} className="group relative">
                 <Link
                   href={item.href}
-                  className="relative text-white/70 transition hover:text-white"
+                  className="relative text-slate-600 transition hover:text-slate-900 dark:text-white/70 dark:hover:text-white"
                 >
                   {item.label}
                   <span className="pointer-events-none absolute inset-x-0 -bottom-2 h-px origin-right scale-x-0 bg-gradient-to-l from-accent-blue via-accent-purple to-accent-orange transition duration-300 ease-out group-hover:origin-left group-hover:scale-x-100" />
@@ -81,7 +85,7 @@ export function Header() {
           <button
             onClick={toggleTheme}
             aria-label="تغییر حالت روشن و تیره"
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:border-white/30 hover:bg-white/10"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-black/10 bg-white text-slate-900 transition hover:border-black/20 hover:bg-slate-100 dark:border-white/10 dark:bg-white/5 dark:text-white dark:hover:border-white/30 dark:hover:bg-white/10"
           >
             {mounted && theme === "light" ? (
               <SunIcon className="h-5 w-5" />
@@ -92,7 +96,7 @@ export function Header() {
 
           <Link
             href="#contact"
-            className="rounded-full border border-white/15 bg-white/5 px-5 py-2 text-xs font-semibold text-white transition hover:border-accent-purple/60 hover:bg-accent-purple/20"
+            className="rounded-full border border-black/10 bg-slate-900 px-5 py-2 text-xs font-semibold text-white transition hover:bg-slate-800 dark:border-white/15 dark:bg-white/5 dark:text-white dark:hover:border-accent-purple/60 dark:hover:bg-accent-purple/20"
           >
             رزرو جلسه
           </Link>

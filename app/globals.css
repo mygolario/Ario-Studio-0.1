@@ -10,6 +10,11 @@
   --accent-orange: #ff6b35;
   --accent-purple: #9d4edd;
   --accent-blue: #3a86ff;
+  color-scheme: light;
+}
+
+:root.dark {
+  color-scheme: dark;
 }
 
 * {
@@ -36,13 +41,18 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--background-dark);
+  min-height: 100%;
 }
 
 body {
-  @apply bg-[var(--background-dark)] text-[var(--text-light)] transition-colors duration-500 ease-out antialiased;
+  direction: rtl;
+  @apply bg-[var(--background-light)] text-[var(--text-dark)] transition-colors duration-500 ease-out antialiased;
   font-family: var(--font-vazirmatn), system-ui, -apple-system, BlinkMacSystemFont,
     "Segoe UI", sans-serif;
+}
+
+.dark body {
+  @apply bg-[var(--background-dark)] text-[var(--text-light)];
 }
 
 @layer utilities {
@@ -68,5 +78,11 @@ body {
 
   .glow-card > * {
     @apply relative z-[1];
+  }
+}
+
+@layer components {
+  .section-wrapper {
+    @apply w-full px-4 sm:px-6 py-16 sm:py-20;
   }
 }

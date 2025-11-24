@@ -11,11 +11,11 @@ import { WhyUs } from "./components/WhyUs";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background-dark text-white">
+    <div className="min-h-screen bg-background-light text-slate-900 dark:bg-background-dark dark:text-white">
       <Header />
-      <main className="mx-auto flex w-full max-w-6xl flex-col gap-32 px-6 pb-24 pt-32">
+      <main className="mx-auto flex w-full max-w-6xl flex-col gap-32 pb-24 pt-32">
         <Hero />
-        <section id="services" className="space-y-16">
+        <section id="services" className="section-wrapper space-y-16">
           <Packages />
           <Services />
         </section>
